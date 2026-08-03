@@ -1,0 +1,4 @@
+outlook-session.json
+node_modules/
+.env
+*.log
